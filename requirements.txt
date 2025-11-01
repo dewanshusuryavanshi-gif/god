@@ -1,0 +1,13 @@
+FastAPI
+fastapi
+uvicorn[standard]>
+python-multipart
+
+Machine 
+transformers
+torch
+sentencepiece
+
+File
+pypdf
+python-docx
